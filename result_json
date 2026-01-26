@@ -1,0 +1,27 @@
+airflow=# SELECT * FROM json_food_prefs;
+   name   | species |      food      | preference 
+----------+---------+----------------+------------
+ Meowsy   | cat     | tuna           | like
+ Meowsy   | cat     | catnip         | like
+ Meowsy   | cat     | ham            | dislike
+ Meowsy   | cat     | zucchini       | dislike
+ Barky    | dog     | bones          | like
+ Barky    | dog     | carrots        | like
+ Barky    | dog     | tuna           | dislike
+ Purrpaws | cat     | mice           | like
+ Purrpaws | cat     | cookies        | dislike
+ Whiskers | cat     | celery         | like
+ Whiskers | cat     | strawberries   | like
+ Whiskers | cat     | carrots        | dislike
+ Woof     | dog     | dog food       | like
+ Woof     | dog     | cat food       | dislike
+ Fluffy   | cat     | canned food    | like
+ Fluffy   | cat     | dry food       | dislike
+ Kitty    | cat     | fresh food     | like
+ Kitty    | cat     | stale food     | dislike
+ Pupster  | dog     | tomatoes       | like
+ Pupster  | dog     | peas           | like
+ Pupster  | dog     | bread          | dislike
+ Tux      | cat     | fancy dishes   | like
+ Tux      | cat     | basic cat food | dislike
+(23 rows)
